@@ -1,0 +1,2 @@
+backend/models/**/*.pth filter=lfs diff=lfs merge=lfs -text
+backend/federated/federated_models/*.pth filter=lfs diff=lfs merge=lfs -text

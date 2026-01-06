@@ -27,11 +27,12 @@ ENV/
 env/
 .venv
 
-# PyTorch Models
+# PyTorch Models (excluding trained models in backend)
 *.pth
 *.pt
 *.ckpt
-!models/*.pth
+!backend/models/**/*.pth
+!backend/federated/federated_models/*.pth
 
 # Environment Variables
 .env
